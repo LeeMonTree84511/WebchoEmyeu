@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Món quà dành cho bạn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@500;600;700&family=Fraunces:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scene" id="scene">
+  <div class="aura"></div>
+
+  <div class="float-wrap">
+    <div class="gift">
+      <div class="bow"></div>
+      <div class="gift-lid">
+        <div class="ribbon-h"></div>
+      </div>
+      <div class="gift-body">
+        <div class="ribbon-v"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tap-hint">
+    <span class="sparkle">✨</span>
+    <span>tap to open</span>
+    <span class="sparkle">✨</span>
+  </div>
+
+  <div class="burst" id="burst"></div>
+</div>
+
+<!-- ============ TRANG NỘI DUNG — chờ mày gửi text thật + file nhạc ============ -->
+<div id="content">
+
+  <!-- Slide 2: mở đầu -->
+  <div id="slide2">
+    <span class="deco-emoji" style="top:6%; left:4%;">💗</span>
+    <span class="deco-emoji" style="top:8%; right:5%;">✨</span>
+    <span class="deco-emoji" style="bottom:10%; right:6%;">🌸</span>
+    <span class="deco-emoji" style="bottom:12%; left:5%;">💐</span>
+
+    <div class="music-pill" id="musicPill">
+      <span class="note-icon">🎵</span>
+      <span id="musicLabel">Dạo này</span>
+      <span class="eq"><span></span><span></span><span></span></span>
+    </div>
+
+    <h1 class="msg-title">
+      Gửi Yếu Dấu của<span class="accent"> Mtri</span>.
+    </h1>
+
+    <p class="msg-quote">
+      "Mtri sẽ làm mọi cách để sửa chữa sai lầm và chắc chắn rằng không bao giờ tái phạm."
+    </p>
+
+    <div class="msg-divider"></div>
+
+    <div class="scroll-hint">
+      <span>KÉO XUỐNG ĐI CỤC DÀNG</span>
+      <span class="arrow">↓</span>
+    </div>
+
+    <!-- Thay src="dao-nay.mp3" bằng file nhạc thật, để cùng thư mục với file html -->
+    <audio id="bgAudio" src="dao-nay.mp3" preload="none" loop></audio>
+  </div>
+
+  <!-- Slide 3: lá thư xin lỗi -->
+  <div id="slide3">
+    <img class="letter-gif" src="https://media.tenor.com/uRzMIon_NBgAAAAj/bubuiak14kiss1.gif" alt="">
+
+    <p class="eyebrow">Mtri rất hối hận và mong em cho mtri cơ hội để bù đắp những gì đã mất.</p>
+
+    <h2 class="slide3-title">
+      Mtri xin lỗi vì đã làm em <span class="accent">tổn thương</span>
+    </h2>
+
+    <div class="letter-body">
+      <p>
+        Mtri thật sự xin lỗi em vì đã để bản thân lặp lại sai lầm này một lần nữa. 
+        Mtri biết cảm giác thất vọng trong em lúc này lớn đến thế nào, bởi vì Mtri đã không giữ trọn vẹn được niềm tin mà em trao gửi. 
+        Mtri không muốn bao biện hay tìm lý do cho sự thiếu sót của mình. 
+        Mtri chỉ mong em biết rằng Mtri thực sự hối hận và đang nhìn nhận lại bản thân một cách nghiêm túc nhất. 
+        Mong em cho Mtri thêm thời gian và cơ hội để chứng minh sự thay đổi bằng hành động thực tế.
+      </p>
+      <p>
+        Sự thật là <span class="highlight">Mtri yêu em rất nhiều</span>. Mỗi khi thấy em im lặng hay mệt mỏi, Mtri thực sự cảm thấy dằn vặt và tự trách bản thân rất nhiều.
+         Đáng lẽ ra Mtri phải là người mang lại niềm vui và sự an tâm cho em. 
+         Mtri hứa từ nay về sau sẽ học cách lắng nghe nhiều hơn, chú ý đến từng cảm xúc nhỏ nhất của em và không để những chuyện vô lý như vậy làm ảnh hưởng đến hai đứa mình nữa.
+      </p>
+      <p>
+       Mtri chân thành xin lỗi vì những lời nói và hành động bốc đồng vừa qua đã làm em bị tổn thương sâu sắc.
+       Mtri biết em đang gánh chịu những tổn thương mà mtri đã gây ra trong những ngày vừa qua. Nhìn người mình 
+       thương phải khóc vì chịu ấm ức vì mtri. Mtri mún được xoa dịu nổi đau và mình cùng nhau hạnh phúc.
+      </p>
+    </div>
+  </div>
+
+  <!-- Slide 4: những điều anh hối hận -->
+  <div id="slide4">
+    <p class="slide4-eyebrow">hối hận về mọi chuyện mtri gây ra</p>
+    <h2 class="slide4-title">Vì Sao Mtri Xin Lỗi</h2>
+    <div class="slide4-divider"></div>
+
+    <div class="card-grid">
+      <div class="regret-card">
+        <div class="regret-icon">🌹</div>
+        <h3 class="regret-title">Mtri bất cẩn trong lời nói</h3>
+        <p class="regret-desc">Em đã trao cho mtri niềm tin, mà anh lại không nâng niu nó như điều quý giá nhất mình có.</p>
+      </div>
+      <div class="regret-card">
+        <div class="regret-icon">🔄</div>
+        <h3 class="regret-title">Mtri làm cho em cảm thấy cô đơn</h3>
+        <p class="regret-desc">Em xứng đáng có trọn vẹn sự quan tâm của mtri, nhưng mtri chỉ dành cho em một nửa.</p>
+      </div>
+      <div class="regret-card">
+        <div class="regret-icon">🌸</div>
+        <h3 class="regret-title">Mtri khiến em thất vọng</h3>
+        <p class="regret-desc">Mtri đã làm em thất vọng nhiều lần và tất cả lỗi mtri đã nhận ra. </p>
+      </div>
+      <div class="regret-card">
+        <div class="regret-icon">✨</div>
+        <h3 class="regret-title">Mtri đã suy nghĩ sai</h3>
+        <p class="regret-desc">Vào lúc quan trọng nhất, mtri đã không quyết định đúng. Lẽ ra mtri nên chọn suy nghĩ cho em thay vì những hành động gây tổn thương như thế.</p>
+      </div>
+      <div class="regret-card">
+        <div class="regret-icon">💐</div>
+        <h3 class="regret-title">Mtri làm em tổn thương</h3>
+        <p class="regret-desc">Điều đó khiến mtri không ngủ được. Em luôn đối xử tốt với mtri nhưng mtri lại làm ngược lại.</p>
+      </div>
+      <div class="regret-card">
+        <div class="regret-icon">💖</div>
+        <h3 class="regret-title">Mtri đã không nghe lời Em</h3>
+        <p class="regret-desc">Em là người xứng đáng được trân trọng, mỗi ngày.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Slide 5: bộ sưu tập ảnh -->
+  <div id="slide5">
+    <p class="slide5-eyebrow">vì sao Em vẫn luôn quan trọng</p>
+    <h2 class="slide5-title">Cục Dàng Vẫn Là <span class="accent">Tất Cả</span></h2>
+    <div class="slide5-underline"></div>
+
+    <!-- chế độ xem lưới ảnh chính -->
+    <div class="gift-view" id="giftGridView">
+      <div class="polaroid-grid">
+        <div class="polaroid" data-gift="1" style="--gift-c:#e07f9a;">
+          <div class="polaroid-photo">
+            <!-- Thay bằng: <img src="anh-that-1.jpg" alt=""> -->
+            <img src="emiu1.jpg" alt="">
+          </div>
+          <p class="polaroid-caption">khoảnh khắc yêu thích</p>
+        </div>
+        <div class="polaroid" data-gift="2" style="--gift-c:#a97fe0;">
+          <div class="polaroid-photo">
+            <!-- Thay bằng: <img src="anh-that-2.jpg" alt=""> -->
+           <img src="emiu2.jpg" alt="">
+          </div>
+          <p class="polaroid-caption">người ấy</p>
+        </div>
+        <div class="polaroid" data-gift="3" style="--gift-c:#e0a15f;">
+          <div class="polaroid-photo">
+            <!-- Thay bằng: <img src="anh-that-3.jpg" alt=""> -->
+            <img src="emiu3.jpg" alt="">
+          </div>
+          <p class="polaroid-caption">nụ cười của em</p>
+        </div>
+      </div>
+
+      <div class="open-all-wrap">
+        <button class="open-all-btn" id="openAllBtn">Mở hộp quà</button>
+      </div>
+    </div>
+
+    <!-- chế độ xem chi tiết: hộp quà + ảnh bí mật bên trong -->
+    <div class="gift-view gift-detail hidden" id="giftDetailView">
+      <button class="gift-back-btn" id="giftBackBtn">← quay lại</button>
+      <h3 class="gift-detail-title">quà bất ngờ dành cho em</h3>
+      <p class="gift-detail-sub">một hộp quà nhỏ đang chờ được mở</p>
+    
+    
+
+      <div class="mini-gift-wrap" id="miniGiftWrap">
+        <div class="mini-bow" id="miniBow"></div>
+        <div class="mini-gift-lid" id="miniGiftLid"></div>
+        <div class="mini-gift-body" id="miniGiftBody"></div>
+      </div>
+
+      <p class="gift-hint" id="giftHint">Chạm vào hộp quà để mở</p>
+
+      <div class="mini-reveal-groups" id="miniRevealGroups"></div>
+    </div>
+  </div>
+
+  <!-- Slide 6: làm hòa & tha thứ -->
+  <div id="slide6">
+    <div class="final-flowers">🌸 🌺 🌷 🌸 🌷</div>
+
+    <p class="final-eyebrow">không biện minh, chỉ có yêu thương</p>
+
+    <h2 class="final-title">Em Hãy Tha Thứ Cho Mtri.</h2>
+
+    <p class="final-body">
+      Mtr không xin em quên hết mọi chuyện. Mtri cũng không xin em giả vờ như
+      chưa từng có gì xảy ra. Vì mtri sẽ không bao giờ hết iu Em,
+       Em xứng đáng với mọi cố gắng của anh, và còn hơn thế nữa.
+    </p>
+
+    <div class="final-heart">💗</div>
+
+    <div class="choice-row">
+      <button class="forgive-btn yes-btn" id="yesBtn">Em hãy tha thứ cho Mtri 🥺</button>
+      <button class="forgive-btn no-btn" id="noBtn">Em không tha thứ cho Mtri 😠</button>
+    </div>
+
+    <p class="love-reveal" id="loveReveal">Yêu em thật lớn 💗</p>
+
+    <p class="final-signature">Viết bằng tình yêu, sự ăn năn, và rất nhiều can đảm 🌸</p>
+
+    <p class="final-footer">Được tạo ra dành riêng cho em</p>
+
+    <div id="finalBurst"></div>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
